@@ -1,0 +1,6 @@
+{
+  "name": "pr-review",
+  "description": "Review a PR against its work items, changed code and linked code (GitHub and Azure DevOps)",
+  "author": { "name": "amshivraj" },
+  "license": "MIT"
+}

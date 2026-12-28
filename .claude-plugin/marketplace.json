@@ -1,0 +1,12 @@
+{
+  "name": "amshivraj-skills",
+  "description": "Installable agent skills, one plugin per skill",
+  "owner": { "name": "amshivraj" },
+  "plugins": [
+    {
+      "name": "pr-review",
+      "source": "./plugins/pr-review",
+      "description": "Review a PR against its work items, changed code and linked code (GitHub and Azure DevOps)"
+    }
+  ]
+}
