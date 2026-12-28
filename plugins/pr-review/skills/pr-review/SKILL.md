@@ -35,7 +35,7 @@ Number each acceptance criterion `AC1..ACn`. Split a criterion that holds two te
 
 ## 3. Standards
 
-1. Repo rules win: `CONTRIBUTING.md`, `AGENTS.md`, `CLAUDE.md`, `.editorconfig`, analyzer config, `docs/` standards and ADRs. Also the pattern the surrounding code already uses.
+1. Repo rules win: `CONTRIBUTING.md`, `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md`, `.cursor/rules`, `GEMINI.md`, `.editorconfig`, analyzer config, `docs/` standards and ADRs. Also the pattern the surrounding code already uses.
 2. Load a stack checklist only when the diff contains that stack:
 
 | Diff contains | Load |
